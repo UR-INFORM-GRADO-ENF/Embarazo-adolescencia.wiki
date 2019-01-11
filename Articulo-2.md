@@ -1,0 +1,5 @@
+Articulo 2: El aborto: un abordaje bio-psico-social
+
+Resumen: El análisis de las condiciones socio-demográficas del aborto en el mundo y en España revela la inevitabilidad del mismo en toda la geografía mundial. Las diferen- cias se sitúan en el grado de inseguridad/peligrosidad y sus consecuencias en la salud físico-psíquica y la vida de las mujeres. Se perfila más detalladamente el embarazo y aborto en la adolescencia y las condiciones/valores que lo propician. Se describen las consecuencias de la “maternidad precoz obligada” en la vida de las adolescentes y sus hijos e hijas, la vulnerabilidad de algunas mujeres para ejercer un control sobre sus cuerpos, así como el abordaje que se precisa para realizar una eficaz Política de Salud Sexual y Reproductiva que incida realmente en la reducción de la incidencia del aborto y en el bienestar de las mujeres.
+
+Link: [Artículo 2](https://github.com/UR-INFORM-GRADO-ENF/Embarazo-adolescencia/blob/master/Dialnet-ElAborto-4954380.pdf)
