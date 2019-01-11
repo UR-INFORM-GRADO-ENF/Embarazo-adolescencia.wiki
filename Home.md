@@ -1,0 +1,1 @@
+Nuestro grupo esta formado por Ainhoa Zaldivar, Carla Sarabia y Naroa Regalado. Y el tema que nos ha tocado y del cual hemos hecho una presentación de PowerPoint y un poster basado en 3 artículos es el "**embarazo en la adolescencia**". 
